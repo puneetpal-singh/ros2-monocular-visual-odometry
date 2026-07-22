@@ -1,0 +1,12 @@
+vo_node:
+  ros__parameters:
+    max_features: 1000
+    match_ratio: 0.7
+    min_matches: 20
+    ransac_threshold: 1.0
+    fx: 525.0
+    fy: 525.0
+    cx: 319.5
+    cy: 239.5
+    min_depth: 0.1
+    max_depth: 50.0

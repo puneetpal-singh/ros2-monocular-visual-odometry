@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+install/
+log/
+.colcon/
+*.bag/
+*.db3
+*.mcap
+ate_trajectory.png
